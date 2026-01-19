@@ -1,6 +1,6 @@
 //Objetivo: Criar uma variavel para armazenar o nome
 
-let nickname = "Aalkbab"
+let nickname = " Aalkbab"
 
 //variavel para armazenar a experiência de um herói(xp)
 let xp = 2.000 ;
@@ -25,7 +25,7 @@ console.log("Imortal")
 
 let cxp = 0
 while(cxp < 5){
-  console.log("Herói de nome" + nickname + "está no nível de ferro com " + cxp)
+  console.log(" Herói de nome  " + nickname  + "  está no nível de ferro com "  + cxp)
   cxp++
 }
 
